@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in · Karachi One</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Sora:wght@600;700&display=swap">
+  <link rel="stylesheet" href="./css/style.css">
+  <script defer src="./js/login.js"></script>
+  <script defer src="./js/auth.js"></script>
+</head>
+<body>
+  <main>
+    <header class="services-head"><a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true">K</span><span>KARACHI ONE<small>One city. Six solutions.</small></span></a><a class="button button-primary nav-services" href="./services.html">Services</a><a class="button login-btn" data-login href="./login.html">Log in</a></header>
+    <div class="login-box">
+      <h1>Log in</h1>
+      <p>Log in or create an account to use the services.</p>
+      <form id="login-form" class="panel">
+        <label class="field">Username<input name="username" autocomplete="username" required pattern="[A-Za-z0-9_]{3,20}" title="3–20 letters, numbers or _"></label>
+        <label class="field">Password<input name="password" type="password" autocomplete="current-password" required minlength="8" maxlength="100"></label>
+        <div class="form-actions page-actions"><button class="button button-primary" value="login">Log in</button><button class="button button-secondary" value="register">Create account</button></div>
+        <p id="login-message" class="note" role="alert"></p>
+      </form>
+    </div>
+    <p class="note">Demonstration project. Reports are saved to your account and are not sent to any authority. In an emergency, call Rescue 1122.</p>
+  </main>
+</body>
+</html>

@@ -1,7 +1,0 @@
-{
-  "name": "karachi-one",
-  "version": "1.0.0",
-  "private": true,
-  "engines": { "node": ">=22.13" },
-  "scripts": { "start": "node backend/server.js", "test": "node backend/test.js" }
-}
